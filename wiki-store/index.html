@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WIKI MOROCCO / SIZZLE</title>
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;800&family=Playfair+Display:wght@900&display=swap"
+        rel="stylesheet">
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ===================== -->
+    <!-- HEADER -->
+    <!-- ===================== -->
+    <header class="main-header">
+        <div class="header-inner">
+
+            <div class="brand">WIKI MOROCCO</div>
+
+            <nav>
+                <a href="#about">About</a>
+                <a href="#featured">Featured</a>
+                <a href="#">Contact</a>
+            </nav>
+
+            <div class="header-controls">
+
+                <!-- Language Switcher -->
+                <div class="lang-switch">
+                    <span class="lang active" data-lang="en">EN</span>
+                    <span class="divider">|</span>
+                    <span class="lang" data-lang="fr">FR</span>
+                </div>
+
+                <!-- Dark Mode Toggle -->
+                <div class="theme-toggle" id="themeToggle">
+                    <svg class="theme-icon" viewBox="0 0 24 24">
+                        <!-- Sun -->
+                        <circle class="sun-core" cx="12" cy="12" r="5" />
+                        <g class="sun-rays">
+                            <line x1="12" y1="1" x2="12" y2="4" />
+                            <line x1="12" y1="20" x2="12" y2="23" />
+                            <line x1="4.22" y1="4.22" x2="6.34" y2="6.34" />
+                            <line x1="17.66" y1="17.66" x2="19.78" y2="19.78" />
+                            <line x1="1" y1="12" x2="4" y2="12" />
+                            <line x1="20" y1="12" x2="23" y2="12" />
+                            <line x1="4.22" y1="19.78" x2="6.34" y2="17.66" />
+                            <line x1="17.66" y1="6.34" x2="19.78" y2="4.22" />
+                        </g>
+
+                        <!-- Crescent Moon -->
+                        <path class="moon" d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z" />
+                    </svg>
+                </div>
+
+            </div>
+
+        </div>
+    </header>
+
+    <!-- ===================== -->
+    <!-- SPLIT SCREEN -->
+    <!-- ===================== -->
+    <main class="split-wrapper">
+
+        <!-- MEN SIDE -->
+        <section class="panel men" id="men">
+            <div class="panel-inner">
+
+                <!-- HERO -->
+                <section class="men-hero">
+                    <div class="logo">
+                        <h1>WIKI<span class="dot">.</span></h1>
+                        <p>MOROCCO</p>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+        <!-- WOMEN SIDE -->
+        <section class="panel women" id="women">
+            <div class="panel-inner">
+
+                <!-- HERO -->
+                <section class="women-hero">
+                    <div class="logo-women">
+                        <h1>Sizzle</h1>
+                        <p>MOROCCO</p>
+                    </div>
+                </section>
+
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===================== -->
+    <!-- SCRIPT -->
+    <!-- ===================== -->
+    <script src="main.js"></script>
+</body>
+
+</html>
