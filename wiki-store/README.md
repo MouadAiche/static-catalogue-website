@@ -2,6 +2,6 @@
 
 ## 📺 Live Demo  
 
-🔗 [Live Demo](https://wiki-store.vercel.app/)
+🔗 [Live Demo](https://wiki-sizzle-store.vercel.app/)
 
 ---
